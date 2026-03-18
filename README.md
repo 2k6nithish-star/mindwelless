@@ -1,1 +1,1 @@
-# mindwelless
+# mindwellness
